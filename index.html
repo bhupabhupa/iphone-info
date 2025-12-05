@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPhone Info - Complete Hardware & Software Guide</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>📱 iPhone Info Center</h1>
+            <p class="subtitle">Complete Hardware & Inbuilt Software Guide (iPhone 12 - 17 Pro Max)</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="controls">
+            <div class="search-filter">
+                <input type="text" id="searchInput" placeholder="Search iPhone models..." class="search-box">
+                <select id="seriesFilter" class="filter-select">
+                    <option value="all">All Series</option>
+                    <option value="12">iPhone 12 Series</option>
+                    <option value="13">iPhone 13 Series</option>
+                    <option value="14">iPhone 14 Series</option>
+                    <option value="15">iPhone 15 Series</option>
+                    <option value="16">iPhone 16 Series</option>
+                    <option value="17">iPhone 17 Series</option>
+                </select>
+            </div>
+        </section>
+
+        <section id="iphoneList" class="iphone-grid">
+            <!-- iPhone cards will be dynamically generated here -->
+        </section>
+
+        <div id="detailModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <div id="modalBody">
+                    <!-- Detailed iPhone info will be displayed here -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 iPhone Info Center. All specifications are based on official Apple documentation.</p>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
